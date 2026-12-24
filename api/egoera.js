@@ -12,22 +12,22 @@ module.exports = async (req, res) => {
     try {
         if (req.method === 'GET' && req.query && req.query.berria === '1') {
             await redis(['INCR', 'baserri:txanda']);
-            await redis(['DEL', 'baserri:kash', 'baserri:inyat']);
+            await redis(['DEL', 'baserri:inaki', 'baserri:inyat']);
             return res.json({ ok: true, mezua: 'Eginda! Hasieratik hasiko dira.' });
         }
         if (req.method === 'POST') {
             const { nor, n, txanda, berria } = req.body || {};
             if (berria === true) {
                 await redis(['INCR', 'baserri:txanda']);
-                await redis(['DEL', 'baserri:kash', 'baserri:inyat']);
+                await redis(['DEL', 'baserri:inaki', 'baserri:inyat']);
                 return res.json({ ok: true });
             }
-            if (!['kash', 'inyat'].includes(nor) || !(Number.isInteger(n) && n >= 0 && n <= 100)) return res.status(400).json({});
+            if (!['inaki', 'inyat'].includes(nor) || !(Number.isInteger(n) && n >= 0 && n <= 100)) return res.status(400).json({});
             const orain = +(await redis(['GET', 'baserri:txanda'])) || 0;
             if (txanda === orain) await redis(['SET', 'baserri:' + nor, n, 'EX', 604800]);
             return res.json({ ok: true });
         }
-        const [kash, inyat, t] = await redis(['MGET', 'baserri:kash', 'baserri:inyat', 'baserri:txanda']);
-        res.json({ kash: +kash || 0, inyat: +inyat || 0, txanda: +t || 0 });
+        const [inaki, inyat, t] = await redis(['MGET', 'baserri:inaki', 'baserri:inyat', 'baserri:txanda']);
+        res.json({ inaki: +inaki || 0, inyat: +inyat || 0, txanda: +t || 0 });
     } catch { res.status(500).json({}); }
 };
