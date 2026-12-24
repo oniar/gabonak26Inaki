@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Baserri sekretua operazioa</title>
+    <title>Happy Birthday operazioa</title>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap"
           rel="stylesheet">
     <style>
@@ -13,15 +13,12 @@
             --i: #17261c
         }
 
-        body.kash {
+        body.inaki {
             --a: #1746b5;
             --f: #e3ecff
         }
 
-        body.inyat {
-            --a: #9b1d6a;
-            --f: #fde6f3
-        }
+
 
         * {
             box-sizing: border-box
@@ -150,7 +147,7 @@
             return
         }
         const SARIA = J.premio, DET = {};
-        for (const k of ['kash', 'inyat']) {
+        for (const k of ['inaki']) {
             const d = J[k];
             DET[k] = {
                 izena: d.nombre,
@@ -192,7 +189,7 @@
                 marraztu()
             }
             await api({nor, n, txanda: e.txanda});
-            laguna = e[nor == 'kash' ? 'inyat' : 'kash'];
+            laguna = e[nor == 'inaki' ? 'inaki' : 'inaki'];
             egoera()
         }
         let n = d ? lortu(nor) : 0, pista = 0, laguna = null, sync = false, amaitu = d && lortu(nor + '-fin');
@@ -216,28 +213,28 @@
         function egoera() {
             const el = document.getElementById('lag');
             if (!el) return;
-            const o = DET[nor == 'kash' ? 'inyat' : 'kash'];
+            const o = DET[nor == 'inaki' ? 'inaki' : 'inaki'];
             el.textContent = sync ? `${o.ikur} ${o.izena}: ${laguna || 0}/${o.misio.length} misio eginda` : `Galdetu ${o.izena}-(r)i nola doan.`
         }
 
         function marraztu() {
             if (!d) {
-                m.innerHTML = `<h1>Baserri sekretua operazioa</h1><p>Bi detektibe. Bi gailu. Misio bat: <b>oparia</b> lortzea.</p>${Object.entries(DET).map(([k, v]) => `<a class="b" href="?j=${k}">${v.ikur} ${v.izena} naiz</a>`).join('')}`;
+                m.innerHTML = `<h1>Happy Birthday operazioa</h1><p>Bi detektibe. Bi gailu. Misio bat: <b>oparia</b> lortzea.</p>${Object.entries(DET).map(([k, v]) => `<a class="b" href="?j=${k}">${v.ikur} ${v.izena} naiz</a>`).join('')}`;
                 return
             }
             document.body.className = nor;
             if (amaitu) {
-                m.innerHTML = `<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash, DET.inyat].map(x => `<div class="sarrera">🎟️ <b>${SARIA}</b><br>Bisita, animaliekin jolasteko aukera eta amaieran pintxo goxoa!<b><br/> ${x.izena}</b></div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div>`;
+                m.innerHTML = `<h1>Lortu duzu, Urte askotako! 🎉</h1><p>Popitos, detektibe hobena zea.</p>${[DET.inaki].map(x => `<div class="sarrera">🎟️ <b>${SARIA}</b><br>Bisita, animaliekin jolasteko aukera eta amaieran pintxo goxoa!<b><br/> ${x.izena}</b></div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div>`;
                 return;
             }
             const x = d.misio[n];
             let h = `<h1>${d.ikur} ${d.izena} detektibea</h1><div class="bidea">${d.misio.map((_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</div><p id="lag"></p>`;
             if (x) h += `<div class="txartela"><h2>${x.t}</h2><p>${x.q}</p><div class="ik">${x.ik}</div>${x.op ? x.op.map(o => `<button class="lau op">${o}</button>`).join('') : `<input id="er" aria-label="Erantzuna" placeholder="Erantzuna" autocomplete="off"><button id="ok">Egiaztatu</button>`}<p id="msg" role="status"></p><button class="lau" id="pi">Pista bat behar dut</button></div>`;
-            else h += `<div class="txartela"><p>Zure kode zatia:</p><div class="kodea">${d.kodea}</div><p>Elkartu ${DET[nor == 'kash' ? 'inyat' : 'kash'].izena}ekin. Sartu lau zenbakiak: <b>lehenik Kashenak</b>, gero Inyatenak.</p><input id="er" inputmode="numeric" maxlength="4" aria-label="Kodea"><button id="ok">Ireki kutxa</button><p id="msg" role="status"></p></div>`;
+            else h += `<div class="txartela"><p>Zure kode zatia:</p><div class="kodea">${d.kodea}</div><p>Elkartu ${DET[nor == 'inaki' ? 'inaki' : 'inaki'].izena}ekin. Sartu lau zenbakiak:</p><input id="er" inputmode="numeric" maxlength="4" aria-label="Kodea"><button id="ok">Ireki kutxa</button><p id="msg" role="status"></p></div>`;
             m.innerHTML = h;
             egoera();
             const epaitu = v => {
-                if (v.trim().toUpperCase() !== (x ? x.a.trim().toUpperCase() : DET.kash.kodea + DET.inyat.kodea)) {
+                if (v.trim().toUpperCase() !== (x ? x.a.trim().toUpperCase() : DET.inaki.kodea)) {
                     msg.textContent = 'Ia-ia! Saiatu berriro.';
                     return
                 }

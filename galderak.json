@@ -1,9 +1,9 @@
 {
-  "premio": "Basabere Granja Eskola - Lezaun",
-  "kash": {
-    "nombre": "Kash",
-    "icono": "⚽",
-    "codigo": "47",
+  "premio": "Bonus Track Euskal - Herria",
+  "inaki": {
+    "nombre": "Iñaki",
+    "icono": "\uD83E\uDDD1\u200D\uD83E\uDDB2",
+    "codigo": "6985",
     "misiones": [
       {
         "titulo": "Asmakizuna",
@@ -17,22 +17,22 @@
       },
       {
         "titulo": "Hitz nahasia",
-        "pregunta": "Letra hauek nahastuta daude: L-A-T-E-P-O. Zein hitz sortzen dute? Futbolean erabiltzen da!",
-        "dibujo": "\uD83D\uDD20 \uD83C\uDFD0",
-        "respuesta": "PELOTA",
+        "pregunta": "Letra hauek nahastuta daude: T-Z-A-K-L-O-O-K-A  H-E-N-E-L-N-S-A-A-U-T. Zein hitz sortzen dute? Futbolean erabiltzen da!",
+        "dibujo": "\uD83D\uDC37",
+        "respuesta": "ALTZOKOAK LEHENTASUNA",
         "pistas": [
-          "Lau hanka dituena ez da, baina jo egiten da.",
-          "Hasierako letra P da."
+          "Pintada.",
+          "Lehentasuna."
         ]
       },
       {
         "titulo": "Zenbaki-erronka",
-        "pregunta": "Brawl Starsen partida batean 7 trofeo dituzu. Hurrengo partida irabazi eta 5 gehiago lortzen dituzu, eta ondoren beste batean 2 galtzen dituzu. Zenbat trofeo dituzu?",
+        "pregunta": "Arraizak 5 minutuko podcasta bidali zizun atzo, gaur, atzo baino bi gehiagokoa. Zenbat dira guztira entzun beharreko minutuak?",
         "dibujo": "\uD83C\uDFC6 \uD83C\uDFC6 \uD83C\uDFC6",
-        "respuesta": "10",
+        "respuesta": "12",
         "pistas": [
           "Lehenengo gehitu behar duzu.",
-          "7 + 5 = 12. Gero bi kendu."
+          "7 + 5 = 12."
         ]
       },
       {
@@ -46,13 +46,13 @@
         ]
       },
       {
-        "titulo": "Brawl Stars: hasierako laguna",
-        "pregunta": "Brawl Starsen, jokalari berri guztiek hasieran duten borrokalaria da, eta eskopeta batekin tiro egiten du. Nor da?",
-        "dibujo": "\uD83D\uDC69\uD83C\uDFFB \uD83D\uDFE3 \uD83D\uDD2B",
-        "respuesta": "Shelly",
+        "titulo": "Oilaskoak",
+        "pregunta": "Oilasko makinan, oilasko egin gabe batek 11,5€ balio du. Eginak berriz, 10% gehiago. Bi egindako eta bi egin gabe erosi dituzu. Zenbat ordaindu duzu guztira?",
+        "dibujo": "\uD83D\uDC14 \uD83D\uDC14 \uD83D\uDC14",
+        "respuesta": "48,3",
         "pistas": [
-          "Hasierako borrokalaria da, denek dutena.",
-          "Izena S letraz hasten da eta 'Sh' soinuarekin."
+          "Eginak zenbat balio dute?.",
+          "Gehitu 2*eginak + 2*egin gabeak."
         ]
       },
       {
@@ -66,150 +66,43 @@
         ]
       },
       {
-        "titulo": "Planeta gorria",
-        "pregunta": "Zein planeta da 'gorria' deitua, eta zientzialariek bertan bizitzeko bidaia egiteko asmoa dute?",
-        "dibujo": "\uD83D\uDC7D \uD83E\uDE90",
-        "respuesta": "Marte",
+        "titulo": "Ibilgailuak",
+        "pregunta": "Zenbat ibilgailu izan dituzu guztira zure izenean?",
+        "dibujo": "\uD83C\uDFCD\uFE0F \uD83D\uDE97",
+        "respuesta": "5",
         "pistas": [
-          "Lurretik hurbil dagoen planeta bat da, Eguzkitik laugarrena.",
-          "M letraz hasten da eta bost letra ditu."
+          "Kotxeak eta Motoak.",
+          "4 baino gehiago."
         ]
       },
       {
-        "titulo": "Alderantzizko magia",
-        "pregunta": "Esan alderantziz 'UTALO' hitza. Zein hitz berria sortzen da?",
-        "dibujo": "⛵",
-        "respuesta": "OLATU",
+        "titulo": "Pelotari",
+        "pregunta": "Artolak irabazi dituen txapel kopurua lehendabiziko mailan. Idatzi letraz.",
+        "dibujo": "⚾",
+        "respuesta": "ZERO",
         "pistas": [
-          "Atzetik aurrera irakurri behar duzu.",
-          "Hasierako letra A da."
+          "Bigarren mailan baino gutxiago.",
+          "Z da lehen letra."
         ]
       },
       {
-        "titulo": "Uda goxoa",
-        "pregunta": "Hotza naiz, gozoa naiz, kono batean edo kopa batean jaten nauzu, eta eguzkitan urtzen naiz. Zer naiz?",
+        "titulo": "Motoak",
+        "pregunta": "MotoGPn Marc Marquezek irabazi dituen munduko txapelketa kopurua.",
         "dibujo": "\uD83C\uDF66 \uD83C\uDF68 \uD83C\uDF67",
-        "respuesta": "Izozkia",
+        "respuesta": "8",
         "pistas": [
-          "Udan jaten da, batez ere.",
-          "Txokolatezkoa, bainilazkoa edo marrubizkoa izan daiteke."
+          "Moto2 eta 125ak zenbatu gabe.",
+          "10 baino gutxiago."
         ]
       },
       {
-        "titulo": "Ura eta bere hiru aurpegiak",
-        "pregunta": "Urak hiru egoera ditu: izotza, ura eta lurruna. Zein egoeratan dago ura dutxa bero bat hartzen duzunean ikusten den lainoan?",
+        "titulo": "Gurasoak eta zuek",
+        "pregunta": "Trini eta Joseinaren adinari batu Iker eta zure adina.",
         "dibujo": "\uD83D\uDCA7 \uD83E\uDDCA ☁\uFE0F",
-        "respuesta": "Lurruna",
+        "respuesta": "182",
         "pistas": [
-          "Beroak ura aldatzen du.",
-          "Ispilua lainotzen du."
-        ]
-      }
-    ]
-  },
-  "inyat": {
-    "nombre": "Inyat",
-    "icono": "👟",
-    "codigo": "29",
-    "misiones": [
-      {
-        "titulo": "Main character energy",
-        "pregunta": "Zerbait badut ispiluan begiratzen duzunean zure ondoan agertzen dena, baina ez du hitzik egiten. Zer da?",
-        "dibujo": "🪞 ✨ 😎",
-        "respuesta": "Islada",
-        "pistas": [
-          "Beira edo ur bare baten beharra dauka agertzeko.",
-          "Zure mugimendu berberak egiten ditu, baina alderantziz."
-        ]
-      },
-      {
-        "titulo": "DBHko lehen eguna",
-        "pregunta": "DBHn ikasgai berriak dituzu, eta guztiak antolatzeko ezinbestekoa da: astelehenetik ostiralera esaten dizu zer dagoen hurrengo orduan. Zer da?",
-        "dibujo": "📅 🎒 🔔",
-        "respuesta": "Ordutegia",
-        "pistas": [
-          "Zure motxilan edo mugikorrean gordetzen duzu.",
-          "Jakingo bazenu noiz den patioa, hau begiratuko zenuke."
-        ]
-      },
-      {
-        "titulo": "Estilo-anagrama",
-        "pregunta": "Letra hauek nahastuta daude: T-I-O-U-F-T. Zein hitz sortzen dute? Sareetan asko erabiltzen da egunaren looka deskribatzeko.",
-        "dibujo": "🔤 👗 👟",
-        "respuesta": "OUTFIT",
-        "pistas": [
-          "Arropen, oinetakoen eta osagarrien konbinazioa da.",
-          "O letraz hasten da eta ingelesetik dator."
-        ]
-      },
-      {
-        "titulo": "Kalkulu azkarra (rebajak)",
-        "pregunta": "30 € balio duen sudadera bat ikusi duzu, eta %20ko deskontua du. Zenbat ordainduko duzu azkenean?",
-        "dibujo": "🏷️ 💸 🛍️",
-        "respuesta": "24",
-        "pistas": [
-          "Lehenengo kalkulatu 30 euroren %10 (3 €).",
-          "Biderkatu bi aldiz deskontua (6 €) eta kendu hasierako prezioari."
-        ]
-      },
-      {
-        "titulo": "Asmakizun dotorea",
-        "pregunta": "Beti aurrera noa, inoiz ez naiz atzera itzultzen, eta batzuetan esaten duzu 'ezin dut sinetsi zein berandu den' orrazten ari zarenean. Zer naiz?",
-        "dibujo": "⏳ 💅 ✨",
-        "respuesta": "Denbora",
-        "pistas": [
-          "Erlojuek neurtzen naute, baina ez nau inork gelditzen.",
-          "DBHn orduak azkarregi edo motelegi pasatzen dira nirekin."
-        ]
-      },
-      {
-        "titulo": "Sekretuaren kutxa",
-        "pregunta": "Pasiloko zure espazio pribatua da: kandadu edo kode batekin ixten da, eta bertan liburuak eta motxila kabitzen dira. Zer da?",
-        "dibujo": "🔐 🚪 📚",
-        "respuesta": "Takila",
-        "pistas": [
-          "Institutuko pasilloetan egoten da lerrokatuta.",
-          "Euskaraz 'taquilla' esaten zaionaren sinonimo ohiko bat da."
-        ]
-      },
-      {
-        "titulo": "Alderantzizko hitza",
-        "pregunta": "Irakurri hitz hau atzetik aurrera: 'DNERT'. Zein hitz agertzen da? Modan dagoen zerbait da.",
-        "dibujo": "🔄 👑 📱",
-        "respuesta": "TREND",
-        "pistas": [
-          "T letraz hasten da atzetik aurrera irakurrita.",
-          "Bideo bat askok errepikatzen dutenean deitzen zaio."
-        ]
-      },
-      {
-        "titulo": "Bip-bip! Abisua",
-        "pregunta": "Zure estiloa beti txukun mantentzen duzu, eta badago gauza bat distira egiten duena zure ilean edo lepoan. Zer da?",
-        "dibujo": "💎 👂 💫",
-        "respuesta": "Belarritakoa",
-        "pistas": [
-          "Bikoteka erabiltzen da gehienetan.",
-          "Urrezkoa, zilarrezkoa edo koloretakoa izan daiteke."
-        ]
-      },
-      {
-        "titulo": "Logika eta drama",
-        "pregunta": "Hirukote batean, A-k B baino altuagoa dela dio, B-k C baino altuagoa dela dio, eta C-k ez du ezer esaten. Nor da altuena?",
-        "dibujo": "📐 👠 🧠",
-        "respuesta": "A",
-        "pistas": [
-          "Ordenatu hiru letrak handienetik txikienera.",
-          "Lehenengo hizkia da."
-        ]
-      },
-      {
-        "titulo": "Azken ukitua",
-        "pregunta": "Ez da ikusten, ez da ukitzen, baina gelan sartzean jendeak nabaritzen du: usain goxokoa da. Zer da?",
-        "dibujo": "🌸 🌬️ 🖤",
-        "respuesta": "Perfumea",
-        "pistas": [
-          "Lepoan edo eskumuturretan botatzen da irten baino lehen.",
-          "Usainarekin lotutako hitza da."
+          "Zorionak, gaur urte bat gehiago duzu.",
+          "180 baino gehiago."
         ]
       }
     ]
